@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNU Automation Mobile — Download</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; min-height:100vh; background:#0d0e10; color:#eceef0; font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; display:flex; justify-content:center; padding:28px 18px; }
+  main { width:100%; max-width:460px; }
+  .card { background:#16181c; border:1px solid #2a2d33; border-radius:18px; padding:24px; margin-bottom:16px; }
+  .brand { display:flex; align-items:center; gap:12px; }
+  .badge { width:48px; height:48px; border-radius:12px; background:linear-gradient(145deg,#242015,#120f0a); border:1px solid #b58a3c; display:grid; place-items:center; font-weight:800; color:#e7b95f; letter-spacing:1px; }
+  h1 { font-size:22px; margin:0; color:#e7b95f; }
+  .sub { color:#9aa0a8; font-size:13px; margin:2px 0 0; }
+  h2 { font-size:15px; margin:0 0 8px; color:#dfe3e8; }
+  .btn { display:block; width:100%; padding:15px; border-radius:12px; border:0; background:#d6f05a; color:#111; font-weight:700; font-size:16px; text-decoration:none; text-align:center; cursor:pointer; }
+  .btn:disabled { opacity:.6; cursor:wait; }
+  .btn.wa { background:#25d366; margin-top:10px; }
+  .ghost { background:transparent; border:1px solid #3a3f47; color:#cfd4da; font-weight:500; font-size:14px; padding:11px; }
+  ol { padding-left:20px; margin:0; color:#c6cbd1; font-size:14px; }
+  li { margin:7px 0; }
+  .meta { font-size:12px; color:#8f959d; word-break:break-all; margin-top:12px; }
+  code { background:#22252b; padding:2px 6px; border-radius:5px; color:#d9dee4; }
+  a { color:#e7b95f; }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <div class="brand">
+      <div class="badge">SNU</div>
+      <div><h1>SNU Automation Mobile</h1><p class="sub">Phone-only · Android 10+ · No PC, no VPS</p></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Download for your phone</h2>
+    <button class="btn" id="dl" disabled>Loading…</button>
+    <a class="btn wa" id="wa" href="#">Share on WhatsApp</a>
+    <div class="meta" id="meta">Checking the latest signed release…</div>
+  </div>
+
+  <div class="card">
+    <h2>How to install</h2>
+    <ol>
+      <li>Tap <b>Download for your phone</b> and open the downloaded <code>.apk</code>.</li>
+      <li>If Android asks, allow <b>Install from this source</b> for your browser.</li>
+      <li>Open SNU Automation and enter your <b>Mobile licence key</b> (PC keys do not work on phones).</li>
+      <li>Future updates install from inside the app — you never need to come back here.</li>
+    </ol>
+    <div class="meta">Need a Mobile key? Contact Nizam Support on WhatsApp from the button above.</div>
+  </div>
+</main>
+<script>
+fetch('latest.json?t=' + Date.now()).then(r => r.json()).then(f => {
+  document.getElementById('dl').disabled = false;
+  document.getElementById('dl').textContent = 'Download v' + f.name + ' (' + Math.round(f.size / 1048576) + ' MB)';
+  document.getElementById('dl').onclick = () => { location.href = f.url; };
+  var msg = 'SNU Automation Mobile v' + f.name + ' — download for Android:\n' + location.origin + location.pathname + '\n\n Mobile licence key required.';
+  document.getElementById('wa').href = 'https://wa.me/?text=' + encodeURIComponent(msg);
+  document.getElementById('meta').textContent = 'Latest: ' + f.tag + ' · code ' + f.code + ' · SHA-256 ' + f.sha256;
+}).catch(e => {
+  document.getElementById('meta').textContent = 'Could not load the update feed. Try reloading.';
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Downloading SNU Automation Mobile…</title>
+</head>
+<body>
+<p>Fetching the latest signed APK… <a href="index.html">Open download page</a></p>
+<script>
+fetch('latest.json?t=' + Date.now()).then(r => r.json()).then(f => {
+  location.replace(f.url);
+}).catch(() => { location.replace('index.html'); });
+</script>
+</body>
+</html>
