@@ -56,7 +56,7 @@
 fetch('latest.json?t=' + Date.now()).then(r => r.json()).then(f => {
   document.getElementById('dl').disabled = false;
   document.getElementById('dl').textContent = 'Download v' + f.name + ' (' + Math.round(f.size / 1048576) + ' MB)';
-  document.getElementById('dl').onclick = () => { location.href = f.url; };
+  document.getElementById('dl').onclick = () => { location.href = 'https://github.com/nizam1-11/snu-automation-mobile-releases/releases/latest/download/SNU-Automation-Mobile-latest.apk'; };
   var msg = 'SNU Automation Mobile v' + f.name + ' — download for Android:\n' + location.origin + location.pathname + '\n\n Mobile licence key required.';
   document.getElementById('wa').href = 'https://wa.me/?text=' + encodeURIComponent(msg);
   document.getElementById('meta').textContent = 'Latest: ' + f.tag + ' · code ' + f.code + ' · SHA-256 ' + f.sha256;
