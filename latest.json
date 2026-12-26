@@ -1,10 +1,10 @@
 {
-    "code":  4,
-    "name":  "1.0.4",
-    "tag":  "v1.0.4",
-    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.4/SNU-Automation-Mobile-v1.0.4-release.apk",
-    "size":  106782093,
-    "sha256":  "b4140a7aeac9b59f24028073d32da85f864a45ed526d5e96406ce2c7b864b885",
-    "notes":  "Updater aligned (v1.0.4 == code 4); SHA-256 + certificate pinning.",
-    "publishedAt":  "2026-12-26T22:11:23Z"
+    "code":  5,
+    "name":  "1.0.5",
+    "tag":  "v1.0.5",
+    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.5/SNU-Automation-Mobile-v1.0.5-release.apk",
+    "size":  106789586,
+    "sha256":  "90f820fe888d65efc525fa942aa2229e4e8b997275ba07b55796f6124615b4d5",
+    "notes":  "Full SNU bridge rename (0 DHB refs), archived DHB reference artifacts, Fetch \u0026 choose video preview for YouTube/TikTok links, animated first-run welcome screen.",
+    "publishedAt":  "2026-12-26T23:02:37Z"
 }
