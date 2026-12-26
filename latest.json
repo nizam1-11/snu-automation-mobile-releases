@@ -1,10 +1,10 @@
 {
-    "size":  106782093,
-    "publishedAt":  "2026-12-26T22:02:06Z",
     "code":  4,
-    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.3/SNU-Automation-Mobile-v1.0.3-release.apk",
-    "name":  "1.0.3",
-    "notes":  "Fixed updater: exact versionCode + SHA-256 + certificate pinning.",
-    "tag":  "v1.0.3",
-    "sha256":  "412dcbb79c6784159c56068b8b0c27864bd39a61071b0c03d83b8944e558dd0a"
+    "name":  "1.0.4",
+    "tag":  "v1.0.4",
+    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.4/SNU-Automation-Mobile-v1.0.4-release.apk",
+    "size":  106782093,
+    "sha256":  "b4140a7aeac9b59f24028073d32da85f864a45ed526d5e96406ce2c7b864b885",
+    "notes":  "Updater aligned (v1.0.4 == code 4); SHA-256 + certificate pinning.",
+    "publishedAt":  "2026-12-26T22:11:23Z"
 }
