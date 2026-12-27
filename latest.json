@@ -1,10 +1,10 @@
 {
-    "code":  7,
-    "name":  "1.0.7",
-    "tag":  "v1.0.7",
-    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.7/SNU-Automation-Mobile-v1.0.7-release.apk",
-    "size":  106791022,
-    "sha256":  "56a93bb17cc596476f34bc98d42e471e81986b61ce5ff2788c02d8ac8e0329d4",
-    "notes":  "Fetch \u0026 choose now expands YouTube channel tabs (Videos / Shorts / Live) into real video entries with thumbnails, duration, and exact count; no more tab-only results.",
-    "publishedAt":  "2026-12-27T08:04:44Z"
+    "code":  8,
+    "name":  "1.0.8",
+    "tag":  "v1.0.8",
+    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.8/SNU-Automation-Mobile-v1.0.8-release.apk",
+    "size":  106792790,
+    "sha256":  "735362922e74a756b909a856aa6dc4eba04cb212a598701e8faaa5f7affe335c",
+    "notes":  "Low-storage guard + 1-tap cleanup: free-space readout in Settings, warning under 1.5 GB, hard download guard under 300 MB, and safe removal of -snu-edited.mp4 Quick Edit copies (originals untouched).",
+    "publishedAt":  "2026-12-27T18:22:46Z"
 }
