@@ -1,10 +1,10 @@
 {
-    "code":  13,
-    "name":  "1.0.13",
-    "tag":  "v1.0.13",
-    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.13/SNU-Automation-Mobile-v1.0.13-release.apk",
-    "size":  106798300,
-    "sha256":  "0bcdd19a2d18e21ca45a535bb973283568e6ff1fc4375e69073dea7488b83128",
-    "notes":  "Queue calendar view: group scheduled posts by day with time, Page and status badges; existing one-tap Retry on failed posts retained and wired to PostService.",
-    "publishedAt":  "2026-12-27T19:14:16Z"
+    "code":  14,
+    "name":  "1.0.14",
+    "tag":  "v1.0.14",
+    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.14/SNU-Automation-Mobile-v1.0.14-release.apk",
+    "size":  106798752,
+    "sha256":  "b5f7385f88252e920d2c1b2255ec8b437594f9b81b9ba1f7b571bc79efd52eec",
+    "notes":  "In-app licence device info: bound device + short device ID, key hint, remaining offline grace hours, next 15-min check, and seat-transfer guidance in Settings.",
+    "publishedAt":  "2026-12-27T19:20:35Z"
 }
