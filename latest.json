@@ -1,10 +1,10 @@
 {
-    "code":  10,
-    "name":  "1.0.10",
-    "tag":  "v1.0.10",
-    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.10/SNU-Automation-Mobile-v1.0.10-release.apk",
-    "size":  106790258,
-    "sha256":  "72dc7cd8052a65febfa729494fc86b370795fa78df9bb0ec941e9464a4b82ab0",
-    "notes":  "Fetch \u0026 choose polish: All/Shorts/Long/Live filter chips, Select first N, SHORT/LIVE badges, real total duration and file-size summary when available.",
-    "publishedAt":  "2026-12-27T18:38:20Z"
+    "code":  11,
+    "name":  "1.0.11",
+    "tag":  "v1.0.11",
+    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.11/SNU-Automation-Mobile-v1.0.11-release.apk",
+    "size":  106795292,
+    "sha256":  "cf4a0bf125239d5ef0dceb4066ff7604882fa045e418b7014534b14ef81e68cb",
+    "notes":  "Roman Urdu / English language toggle in Settings (nav + main headers/buttons translated); includes restored clean HTML assets and Fetch \u0026 choose polish.",
+    "publishedAt":  "2026-12-27T19:00:12Z"
 }
