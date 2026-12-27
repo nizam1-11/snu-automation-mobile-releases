@@ -1,10 +1,10 @@
 {
-    "code":  17,
-    "name":  "1.0.17",
-    "tag":  "v1.0.17",
-    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.17/SNU-Automation-Mobile-v1.0.17-release.apk",
-    "size":  106802000,
-    "sha256":  "b628d53b657d6244cb3fcf645004b18884cfc0ea077331d88d0135dd6dfe3a94",
-    "notes":  "Automatic pre-update backup (last 3 kept) + one-tap Restore auto-backup in Settings. Normal updates already preserve app data (same package/signature, MODE_FULL_INSTALL); this protects setup even if app data is ever cleared. FB tokens and AI keys remain excluded by design.",
-    "publishedAt":  "2026-12-27T20:05:35Z"
+    "code":  18,
+    "name":  "1.0.18",
+    "tag":  "v1.0.18",
+    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.18/SNU-Automation-Mobile-v1.0.18-release.apk",
+    "size":  106802792,
+    "sha256":  "4b9b18eb5f03f3fb1e9e4fa837ab0e410792ae2ebe8c6d39b056fa85f3f29145",
+    "notes":  "Visible post-update data integrity proof in Settings: shows channels, connected Pages, workflows, saved videos and previous→current app code, confirming in-place update preserved all data (same package + keystore; TokenVault AndroidKeyStore tokens intact).",
+    "publishedAt":  "2026-12-27T20:15:49Z"
 }
