@@ -1,10 +1,10 @@
 {
-    "code":  12,
-    "name":  "1.0.12",
-    "tag":  "v1.0.12",
-    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.12/SNU-Automation-Mobile-v1.0.12-release.apk",
-    "size":  106797780,
-    "sha256":  "e1ee2ed8d5236c959e5422516e8be8704e940945188c97d0cf65996b8b35e29e",
-    "notes":  "Backup \u0026 restore settings: export channels, Pages setup (no tokens), workflows, caption templates and non-secret settings to JSON; restore with duplicate-safe import. AI keys and Facebook tokens are never exported.",
-    "publishedAt":  "2026-12-27T19:07:36Z"
+    "code":  13,
+    "name":  "1.0.13",
+    "tag":  "v1.0.13",
+    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.13/SNU-Automation-Mobile-v1.0.13-release.apk",
+    "size":  106798300,
+    "sha256":  "0bcdd19a2d18e21ca45a535bb973283568e6ff1fc4375e69073dea7488b83128",
+    "notes":  "Queue calendar view: group scheduled posts by day with time, Page and status badges; existing one-tap Retry on failed posts retained and wired to PostService.",
+    "publishedAt":  "2026-12-27T19:14:16Z"
 }
