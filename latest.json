@@ -1,10 +1,10 @@
 {
-    "code":  16,
-    "name":  "1.0.16",
-    "tag":  "v1.0.16",
-    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.16/SNU-Automation-Mobile-v1.0.16-release.apk",
-    "size":  106800608,
-    "sha256":  "587b440ca566bbf84989178c7b685d7653257c04c021e49b43c13e6c72b03a4d",
-    "notes":  "Fix false licence lock from wrong phone clock: calibrate time against the licence server Date header, guard monotonic time, and show an honest Date \u0026 time hint when clock skew is detected. Creating new keys never revokes other keys (server verified).",
-    "publishedAt":  "2026-12-27T19:44:41Z"
+    "code":  17,
+    "name":  "1.0.17",
+    "tag":  "v1.0.17",
+    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.17/SNU-Automation-Mobile-v1.0.17-release.apk",
+    "size":  106802000,
+    "sha256":  "b628d53b657d6244cb3fcf645004b18884cfc0ea077331d88d0135dd6dfe3a94",
+    "notes":  "Automatic pre-update backup (last 3 kept) + one-tap Restore auto-backup in Settings. Normal updates already preserve app data (same package/signature, MODE_FULL_INSTALL); this protects setup even if app data is ever cleared. FB tokens and AI keys remain excluded by design.",
+    "publishedAt":  "2026-12-27T20:05:35Z"
 }
