@@ -1,10 +1,10 @@
 {
-    "code":  11,
-    "name":  "1.0.11",
-    "tag":  "v1.0.11",
-    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.11/SNU-Automation-Mobile-v1.0.11-release.apk",
-    "size":  106795292,
-    "sha256":  "cf4a0bf125239d5ef0dceb4066ff7604882fa045e418b7014534b14ef81e68cb",
-    "notes":  "Roman Urdu / English language toggle in Settings (nav + main headers/buttons translated); includes restored clean HTML assets and Fetch \u0026 choose polish.",
-    "publishedAt":  "2026-12-27T19:00:12Z"
+    "code":  12,
+    "name":  "1.0.12",
+    "tag":  "v1.0.12",
+    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.12/SNU-Automation-Mobile-v1.0.12-release.apk",
+    "size":  106797780,
+    "sha256":  "e1ee2ed8d5236c959e5422516e8be8704e940945188c97d0cf65996b8b35e29e",
+    "notes":  "Backup \u0026 restore settings: export channels, Pages setup (no tokens), workflows, caption templates and non-secret settings to JSON; restore with duplicate-safe import. AI keys and Facebook tokens are never exported.",
+    "publishedAt":  "2026-12-27T19:07:36Z"
 }
