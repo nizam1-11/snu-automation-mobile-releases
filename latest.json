@@ -1,10 +1,10 @@
 {
-    "code":  9,
-    "name":  "1.0.9",
-    "tag":  "v1.0.9",
-    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.9/SNU-Automation-Mobile-v1.0.9-release.apk",
-    "size":  106792878,
-    "sha256":  "c96ae1cc7698fabc18dcf3a80e98e9b99dd7f63e4f40e3a7f0a0db3e9c9bbba9",
-    "notes":  "Quick Edit preview: Quick edit button on every downloaded video runs bundled ffmpeg with saved Quick Edit settings, scans the edited copy into the gallery, and keeps the original file.",
-    "publishedAt":  "2026-12-27T18:30:29Z"
+    "code":  10,
+    "name":  "1.0.10",
+    "tag":  "v1.0.10",
+    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.10/SNU-Automation-Mobile-v1.0.10-release.apk",
+    "size":  106790258,
+    "sha256":  "72dc7cd8052a65febfa729494fc86b370795fa78df9bb0ec941e9464a4b82ab0",
+    "notes":  "Fetch \u0026 choose polish: All/Shorts/Long/Live filter chips, Select first N, SHORT/LIVE badges, real total duration and file-size summary when available.",
+    "publishedAt":  "2026-12-27T18:38:20Z"
 }
