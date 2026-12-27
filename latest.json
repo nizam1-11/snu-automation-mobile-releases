@@ -1,10 +1,10 @@
 {
-    "code":  14,
-    "name":  "1.0.14",
-    "tag":  "v1.0.14",
-    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.14/SNU-Automation-Mobile-v1.0.14-release.apk",
-    "size":  106798752,
-    "sha256":  "b5f7385f88252e920d2c1b2255ec8b437594f9b81b9ba1f7b571bc79efd52eec",
-    "notes":  "In-app licence device info: bound device + short device ID, key hint, remaining offline grace hours, next 15-min check, and seat-transfer guidance in Settings.",
-    "publishedAt":  "2026-12-27T19:20:35Z"
+    "code":  15,
+    "name":  "1.0.15",
+    "tag":  "v1.0.15",
+    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.15/SNU-Automation-Mobile-v1.0.15-release.apk",
+    "size":  106800188,
+    "sha256":  "cea38cbe7c0918e6a52e6b5b1a1425cdcd015963ae749b0c9365ce37b8bf4965",
+    "notes":  "Background posting heartbeat: honest live status on Home showing battery exemption, running services, due posts and next scheduled post; refreshes every 30 seconds.",
+    "publishedAt":  "2026-12-27T19:26:58Z"
 }
