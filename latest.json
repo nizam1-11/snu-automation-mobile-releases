@@ -1,10 +1,10 @@
 {
-    "code":  6,
-    "name":  "1.0.6",
-    "tag":  "v1.0.6",
-    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.6/SNU-Automation-Mobile-v1.0.6-release.apk",
-    "size":  106789682,
-    "sha256":  "517a5135cd3cdb5678d5be3b989fbc2889fa8e56415de48c87099ee0170b7bf3",
-    "notes":  "Update feed switched to GitHub Pages with cache-buster to avoid stale raw.githubusercontent CDN. Includes full SNU bridge rename, archived DHB reference artifacts, Fetch \u0026 choose video preview, animated first-run welcome.",
-    "publishedAt":  "2026-12-26T23:09:04Z"
+    "code":  7,
+    "name":  "1.0.7",
+    "tag":  "v1.0.7",
+    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.7/SNU-Automation-Mobile-v1.0.7-release.apk",
+    "size":  106791022,
+    "sha256":  "56a93bb17cc596476f34bc98d42e471e81986b61ce5ff2788c02d8ac8e0329d4",
+    "notes":  "Fetch \u0026 choose now expands YouTube channel tabs (Videos / Shorts / Live) into real video entries with thumbnails, duration, and exact count; no more tab-only results.",
+    "publishedAt":  "2026-12-27T08:04:44Z"
 }
