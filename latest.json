@@ -1,10 +1,10 @@
 {
-    "code":  18,
-    "name":  "1.0.18",
-    "tag":  "v1.0.18",
-    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.18/SNU-Automation-Mobile-v1.0.18-release.apk",
-    "size":  106802792,
-    "sha256":  "4b9b18eb5f03f3fb1e9e4fa837ab0e410792ae2ebe8c6d39b056fa85f3f29145",
-    "notes":  "Visible post-update data integrity proof in Settings: shows channels, connected Pages, workflows, saved videos and previous→current app code, confirming in-place update preserved all data (same package + keystore; TokenVault AndroidKeyStore tokens intact).",
-    "publishedAt":  "2026-12-27T20:15:49Z"
+    "code":  19,
+    "name":  "1.0.19",
+    "tag":  "v1.0.19",
+    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.19/SNU-Automation-Mobile-v1.0.19-release.apk",
+    "size":  106803820,
+    "sha256":  "e0a6b53ed2c63bc14dbf4b10c353d762065718d6b8222cbad8edb5abaadc86fe",
+    "notes":  "Fixed 4 audited bugs: Quick Edit settings now actually update (CONFLICT_REPLACE), Videos Quick edit button handler implemented, bottom nav dock translates to Roman Urdu + language persisted in settings, and APK SHA-256 verification now streams (no 102 MB heap spike).",
+    "publishedAt":  "2027-01-02T15:10:49Z"
 }
