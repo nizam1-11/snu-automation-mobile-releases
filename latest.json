@@ -1,10 +1,10 @@
 {
-    "code":  21,
-    "name":  "1.0.21",
-    "tag":  "v1.0.21",
-    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.21/SNU-Automation-Mobile-latest.apk",
-    "size":  106806200,
-    "sha256":  "69eba45dfc8ce25a7399d5153524268c6d9ed560b39bfd53efb5748f5ad5b161",
-    "notes":  "Caption template editor + live preview in Settings, custom templates in Flows, CaptionEngine token fix.",
-    "publishedAt":  "2027-01-02T16:38:34Z"
+    "code":  22,
+    "name":  "1.0.22",
+    "tag":  "v1.0.22",
+    "url":  "https://github.com/nizam1-11/snu-automation-mobile-releases/releases/download/v1.0.22/SNU-Automation-Mobile-latest.apk",
+    "size":  106807184,
+    "sha256":  "6dabee9be5794db962dba00f1137312d5f5e94291215259074b2dfcba32e657c",
+    "notes":  "Quick Edit quality upgrade: frame-accurate trim, no upscaling on small videos, fps filter, faststart, unique edited copies.",
+    "publishedAt":  "2027-01-02T16:48:39Z"
 }
